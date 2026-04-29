@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">MySite</div>
+
+    <div class="menu" id="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+            <a href="#">Services ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Web</a>
+                <a href="#">App</a>
+                <a href="#">Design</a>
+            </div>
+        </div>
+
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Mobile button -->
+    <div class="toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
